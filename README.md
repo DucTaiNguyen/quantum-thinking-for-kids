@@ -3,7 +3,7 @@
 This project introduces basic coding and logical thinking concepts inspired by quantum computing.
 
 ## (Goal)
-Help kids (age 8–14) understand:
+Help kids (age 8â€“14) understand:
 - Binary thinking (0 and 1)
 - Probability
 - Logical reasoning through simple Python games
@@ -13,6 +13,8 @@ Help kids (age 8–14) understand:
 2. Quantum idea (uncertainty)
 3. Guessing game
 4. Probability game
+## New Feature
+- GUI version using Tkinte
 
 ## How to run
 
